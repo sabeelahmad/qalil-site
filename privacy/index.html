@@ -35,19 +35,21 @@
 
   <main id="main" class="wrap">
     <h1>Privacy policy</h1>
-    <p class="meta">Effective 23 October 2026 · updated 29 November 2026</p>
+    <p class="meta">Effective 23 October 2026 · updated 30 November 2026</p>
 
     <p class="lede">Qalil doesn’t collect personal data. There are no accounts, and everything the app stores stays on your phone. The only things Qalil sends are checks for app updates and new versions, requests for the recitation audio if you listen along, downloads of the surahs in the Meaning tab, and anonymous usage counts that you can turn off, all described below. None of them says what you read or which apps you picked.</p>
 
     <h2>What Qalil stores on your phone</h2>
     <p>To work, Qalil keeps a small database on your phone. It holds:</p>
     <ul>
-      <li>your settings: the daily time, your daily target, the weekly increase and the maximum;</li>
+      <li>your settings: the daily time, your daily target, the weekly increase and the maximum, and whether Qalil pauses your apps;</li>
       <li>where you are in the Quran, your bookmark if you set one, and your text size and Quran text choices;</li>
       <li>your reading sessions: when each one started and ended, and how many seconds you were actively reading;</li>
       <li>the days you completed, with that day’s target;</li>
+      <li>whether Qalil has asked why you chose to read without the pause, so it asks only once;</li>
       <li>in the Meaning tab: which surahs you have opened and finished, and when, where you are in a surah, and your answers to its questions.</li>
     </ul>
+    <p>During setup, from Qalil 1.0.7, Qalil asks roughly how long you’re on your phone each day. Your answer is only used to fill in a line on the next screen. It isn’t saved, and it’s never sent.</p>
     <p>This stays on your phone. The anonymous usage counts described below include a few numbers about your reading, such as how many seconds a visit to the reader lasted, but never where you are in the Quran or what you read. Qalil doesn’t ask for your name, email or anything else about you, and there’s nothing to sign in to.</p>
     <p>If you use iCloud Backup or back up to a computer, iOS includes Qalil’s data in that backup, as it does for every app. That backup belongs to you and Apple. On Android, if backup is on, Android includes Qalil’s data in your Google account’s backup, as it does for most apps. That backup belongs to you and Google. Qalil can’t access either.</p>
 
@@ -79,6 +81,7 @@
     <ul>
       <li>when Qalil is opened, comes back to the front or goes to the background;</li>
       <li>during setup: which setup screens you reached, whether Screen Time access was given, your daily target in minutes, and how many apps and categories you picked (never which ones);</li>
+      <li>during setup, from Qalil 1.0.7: if Screen Time access wasn’t given, how the request ended (refused, no passcode on the iPhone, or a technical problem) with Apple’s error code; if you choose to read without pausing apps, that you did and on which setup screen; and whether you answered the optional question about why, and which of its fixed answers you tapped. There’s nowhere to type;</li>
       <li>in the reader: when it opens and what opened it (the home screen, a reminder or Qalil’s pause screen), how far you were into today’s time (in steps of 10%), and when you leave before the day’s time is done, how you left, how many seconds you read and how many pages you turned on that visit, and whether “Still reading?” appeared;</li>
       <li>when you reach the day’s time: your target in minutes, how many reading sessions it took that day, and which day of reading with Qalil it is;</li>
       <li>when you pause Qalil, for how many days;</li>
@@ -129,6 +132,7 @@
       <li>20 November 2026: added listening along, from Qalil 1.0.4: the recitation audio is streamed from Quranicaudio (and Tarteel for Surah At-Tawbah), which see your IP address, and the bookmark Qalil keeps on your phone.</li>
       <li>22 November 2026: added anonymous usage counts through PostHog, from Qalil 1.0.5: what’s sent and never sent, where it’s stored (the EU), and the Settings switch that turns it off.</li>
       <li>29 November 2026: added the Meaning tab, from Qalil 1.0.6: the surahs it downloads from media.qalil.app (served by Cloudflare, which sees your IP address), the progress and answers it keeps on your phone, and its usage counts, which never say which surah.</li>
+      <li>30 November 2026: from Qalil 1.0.7, Qalil can be used without pausing apps. Added the setup counts that come with it (how a Screen Time request ended, choosing to read without the pause, and an optional one-tap reason), what’s kept on your phone, and that your answer about phone time is never saved or sent.</li>
     </ul>
 
     <h2>Contact</h2>
