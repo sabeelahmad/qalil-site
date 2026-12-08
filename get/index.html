@@ -15,7 +15,7 @@
   <!-- Without JavaScript, fall back to the App Store. -->
   <noscript><meta http-equiv="refresh" content="0; url=https://apps.apple.com/app/apple-store/id6820683400?pt=129584972&amp;ct=web&amp;mt=8"></noscript>
   <script>
-    // Android goes to Google Play once PLAY_URL is set; everything else goes to the App Store.
+    // Android goes to Google Play; everything else goes to the App Store.
     // App Store campaign tracking: pt is our provider token; ct is the campaign name from
     // the link (qalil.app/get?ct=tree), "web" if none. Shows up in App Store Connect > Sources.
     // Custom product pages (App Store Connect > Custom Product Pages): ?page=<name> opens that page instead of the
@@ -26,9 +26,19 @@
     var pageName = (params.get("page") || "").toLowerCase();
     var PAGE = Object.prototype.hasOwnProperty.call(PAGES, pageName) ? PAGES[pageName] : "";
     var APP_STORE_URL = "https://apps.apple.com/app/apple-store/id6820683400?pt=129584972&ct=" + CT + "&mt=8" + (PAGE ? "&ppid=" + PAGE : "");
-    var PLAY_URL = ""; // e.g. "https://play.google.com/store/apps/details?id=<package>"
+    // Google Play campaign tracking: the same ct goes in as utm_campaign, inside Play's referrer parameter.
+    // Shows up in Play Console > Grow users > Store performance (traffic sources, UTM campaigns).
+    var PLAY_URL = "https://play.google.com/store/apps/details?id=com.sabeelahmad.qalil&referrer=" +
+      encodeURIComponent("utm_source=qalil.app&utm_medium=web&utm_campaign=" + CT);
     var isAndroid = /android/i.test(navigator.userAgent);
-    location.replace(isAndroid && PLAY_URL ? PLAY_URL : APP_STORE_URL);
+    location.replace(isAndroid ? PLAY_URL : APP_STORE_URL);
+
+    // If the redirect doesn't happen, the button below opens the same store.
+    document.addEventListener("DOMContentLoaded", function () {
+      var link = document.getElementById("store-link");
+      link.href = isAndroid ? PLAY_URL : APP_STORE_URL;
+      if (isAndroid) link.textContent = "Open Google Play";
+    });
   </script>
 </head>
 <body>
@@ -36,7 +46,7 @@
     <img src="/assets/img/logo.svg" width="96" height="96" alt="">
     <h1>Opening the store…</h1>
     <p class="muted">If nothing happens, use the button below.</p>
-    <p class="soon"><a class="badge" href="https://apps.apple.com/app/apple-store/id6820683400?pt=129584972&amp;ct=web&amp;mt=8"><img src="/assets/img/app-store-badge.svg" width="162" height="54" alt="Download on the App Store"></a></p>
+    <p class="soon"><a id="store-link" class="badge" href="https://apps.apple.com/app/apple-store/id6820683400?pt=129584972&amp;ct=web&amp;mt=8"><img src="/assets/img/app-store-badge.svg" width="162" height="54" alt="Download on the App Store"></a></p>
   </main>
 </body>
 </html>

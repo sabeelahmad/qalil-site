@@ -214,6 +214,21 @@ li::marker {
   margin: 2rem auto 0;
   max-width: 26rem;
 }
+.stores {
+  margin: 1rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+/* On phones, the smallest allowed size (40 px, a quarter of it as clear space) so the two badges fit side by side. */
+@media (max-width: 440px) {
+  .stores .badge {
+    padding: 10px;
+  }
+  .stores .badge img {
+    height: 40px;
+  }
+}
 
 .hadith {
   margin: 3rem auto 0;
@@ -293,7 +308,8 @@ li::marker {
   text-align: center;
   margin-top: 3rem;
 }
-/* Apple's badge, unmodified: at least 40 px tall, with clear space of a quarter of its height. */
+/* The store badges, unmodified (Google's only has its transparent margin trimmed): the same height,
+   at least 40 px tall, with clear space of a quarter of their height. */
 .badge {
   display: inline-block;
   padding: 14px;
