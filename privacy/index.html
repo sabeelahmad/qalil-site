@@ -35,7 +35,7 @@
 
   <main id="main" class="wrap">
     <h1>Privacy policy</h1>
-    <p class="meta">Effective 23 October 2026 · updated 2 December 2026</p>
+    <p class="meta">Effective 23 October 2026 · updated 10 December 2026</p>
 
     <p class="lede">Qalil doesn’t collect personal data. There are no accounts, and everything the app stores stays on your phone. The only things Qalil sends are checks for app updates and new versions, requests for the recitation audio if you listen along, downloads of the surahs in the Meaning tab, and anonymous usage counts that you can turn off, all described below. None of them says what you read or which apps you picked.</p>
 
@@ -73,6 +73,7 @@
     <h2>App updates</h2>
     <p>When Qalil opens, it asks Expo, the service that delivers Qalil’s app updates, whether a newer version of its code is available, and downloads it if so. The request includes a random ID made for this install of Qalil, the app’s version and your phone’s platform (iPhone or Android). If an update ever fails to load, the error message is sent too, so the problem can be fixed. Like any website you visit, Expo also sees your IP address.</p>
     <p>On iPhone, Qalil also asks Apple’s App Store which version of Qalil is the newest, so it can tell you once when a new version is out. The request contains only Qalil’s App Store identifier, nothing about you or your phone. It’s made from Qalil’s home screen, at most every six hours. Like any website you visit, Apple sees your IP address.</p>
+    <p>On Android, Google Play has no such check, so Qalil reads the newest version from a small file on this website, qalil.app/android-version.json, for the same reason: to tell you once when a new version is on Google Play. The request asks only for that file and carries nothing about you or your phone. It’s made from Qalil’s home screen, at most every six hours. This website is hosted by GitHub, which, like any website, sees your IP address.</p>
     <p>Nothing about your reading, your settings or the apps you picked is sent. The random ID isn’t linked to you and isn’t used for tracking or advertising, and deleting Qalil deletes it.</p>
 
     <h2>Anonymous usage counts</h2>
@@ -105,13 +106,13 @@
     <p>The timing of each word, which Qalil uses to highlight the word being recited, is bundled in the app and stays on your phone. Qalil doesn’t save the audio. Listening needs an internet connection, and while you listen the screen stays on so the recitation isn’t interrupted. The time you spend listening counts toward your daily reading time, which stays on your phone like the rest.</p>
 
     <h2>Rating Qalil</h2>
-    <p>On iPhone, when you finish a juz, Qalil may ask iOS to show Apple’s rating prompt. iOS decides whether it appears. If you rate Qalil there, the rating goes to Apple, as it would in the App Store. Qalil never sees who rated it or how.</p>
+    <p>When you finish a juz, and once after your third day of reading, Qalil may ask for the store’s rating prompt: Apple’s on iPhone, Google Play’s on Android. The store decides whether it appears. If you rate Qalil there, the rating goes to Apple or Google, as it would in the store. Qalil never sees who rated it or how.</p>
 
     <h2>What Qalil doesn’t do</h2>
     <ul>
       <li>No tracking or advertising, and no analytics beyond the anonymous usage counts above, which you can turn off.</li>
       <li>No crash reporting, apart from the error message when an app update fails to load.</li>
-      <li>No third-party services that receive your personal data. The only outside services are Expo, for app updates, Apple’s App Store, for the new-version check, Quranicaudio and Tarteel, for the recitation audio, Cloudflare, which serves the Meaning surahs from media.qalil.app, and PostHog, for the anonymous usage counts, as described above. None of them receives what you read, your bookmark or the apps you picked.</li>
+      <li>No third-party services that receive your personal data. The only outside services are Expo, for app updates, Apple’s App Store, for the new-version check on iPhone, GitHub, which hosts this website and its new-version file for Android, Quranicaudio and Tarteel, for the recitation audio, Cloudflare, which serves the Meaning surahs from media.qalil.app, and PostHog, for the anonymous usage counts, as described above. None of them receives what you read, your bookmark or the apps you picked.</li>
       <li>No other network requests. The Quran text, fonts, translation and word timings are all bundled in the app, so Qalil works offline; without a connection it simply skips both checks, keeps any usage counts on the phone until it’s online again, and only listening along and a surah you haven’t opened yet in the Meaning tab need one. The Privacy and Contact links in Settings open this website in a browser.</li>
     </ul>
 
@@ -134,6 +135,7 @@
       <li>29 November 2026: added the Meaning tab, from Qalil 1.0.6: the surahs it downloads from media.qalil.app (served by Cloudflare, which sees your IP address), the progress and answers it keeps on your phone, and its usage counts, which never say which surah.</li>
       <li>1 December 2026: from Qalil 1.0.7, Qalil can be used without pausing apps. Added the setup counts that come with it (how a Screen Time request ended, choosing to read without the pause, and an optional one-tap reason), what’s kept on your phone, and that your answer about phone time is never saved or sent.</li>
       <li>2 December 2026: the setup counts now include how many apps, categories and websites are picked when the app picker opens and closes (still never which ones), and whether saving them worked.</li>
+      <li>10 December 2026: added the new-version check on Android (the file it reads from this website, hosted by GitHub, and how often), and said that the rating prompt also appears on Android, through Google Play, and once after the third day of reading.</li>
     </ul>
 
     <h2>Contact</h2>
