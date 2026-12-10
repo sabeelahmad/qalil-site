@@ -35,7 +35,7 @@
 
   <main id="main" class="wrap">
     <h1>Privacy policy</h1>
-    <p class="meta">Effective 23 October 2026 · updated 10 December 2026</p>
+    <p class="meta">Effective 23 October 2026 · updated 11 December 2026</p>
 
     <p class="lede">Qalil doesn’t collect personal data. There are no accounts, and everything the app stores stays on your phone. The only things Qalil sends are checks for app updates and new versions, requests for the recitation audio if you listen along, downloads of the surahs in the Meaning tab, and anonymous usage counts that you can turn off, all described below. None of them says what you read or which apps you picked.</p>
 
@@ -86,11 +86,12 @@
       <li>in the reader: when it opens and what opened it (the home screen, a reminder or Qalil’s pause screen), how far you were into today’s time (in steps of 10%), and when you leave before the day’s time is done, how you left, how many seconds you read and how many pages you turned on that visit, and whether “Still reading?” appeared;</li>
       <li>when you reach the day’s time: your target in minutes, how many reading sessions it took that day, and which day of reading with Qalil it is;</li>
       <li>when you pause Qalil, for how many days;</li>
+      <li>when you turn <strong>Share anonymous usage</strong> off or back on, as described below;</li>
       <li>in the Meaning tab: when it opens, which steps of a surah you reach (such as the story or the questions), when you finish a surah, how many surahs you have finished, how many of its questions you got right, whether its recitation and drawing played, whether a drawing failed to download or play, whether you answered the next day’s question right, and when you open Report an issue. Never which surah;</li>
       <li>with each of these: a random ID made for this install of Qalil, the app’s version, your phone’s model and operating system version, its language and time zone. Like any website you visit, PostHog also sees your IP address and may use it to estimate your country.</li>
     </ul>
     <p>Never sent: your name or anything that identifies you, an advertising identifier, the Quran text, which surah, page or ayah you read, your bookmark, your daily time, or which apps you picked. Qalil never links the random ID to you or to other apps, and the counts aren’t used for advertising or sold. Deleting Qalil deletes the random ID. See <a href="https://posthog.com/privacy">PostHog’s privacy policy</a>.</p>
-    <p>You can turn this off at any time in Qalil’s Settings, under <strong>Share anonymous usage</strong>. While it’s off, no usage counts are sent. Qalil still loads PostHog’s settings for the app when it opens; that request carries no usage counts.</p>
+    <p>You can turn this off at any time in Qalil’s Settings, under <strong>Share anonymous usage</strong>. When you turn it off, Qalil sends one last count saying only that it was turned off, so its developer knows how many people turn it off; turning it back on is counted the same way. While it’s off, no usage counts are sent. Qalil still loads PostHog’s settings for the app when it opens; that request carries no usage counts.</p>
 
     <h2>Meaning</h2>
     <p>From Qalil 1.0.6, the Meaning tab explains one surah a day: what’s happening in it, what each ayah means, a drawing for each ayah, and a few questions. The surahs aren’t bundled in the app, so new ones can arrive without an update. Qalil downloads them from its own file server, media.qalil.app, which Cloudflare runs:</p>
@@ -136,6 +137,7 @@
       <li>1 December 2026: from Qalil 1.0.7, Qalil can be used without pausing apps. Added the setup counts that come with it (how a Screen Time request ended, choosing to read without the pause, and an optional one-tap reason), what’s kept on your phone, and that your answer about phone time is never saved or sent.</li>
       <li>2 December 2026: the setup counts now include how many apps, categories and websites are picked when the app picker opens and closes (still never which ones), and whether saving them worked.</li>
       <li>10 December 2026: added the new-version check on Android (the file it reads from this website, hosted by GitHub, and how often), and said that the rating prompt also appears on Android, through Google Play, and once after the third day of reading.</li>
+      <li>11 December 2026: turning <strong>Share anonymous usage</strong> off now sends one last count saying it was turned off, and turning it back on sends one saying so. Nothing is sent while it’s off.</li>
     </ul>
 
     <h2>Contact</h2>
