@@ -11,6 +11,7 @@ Plain HTML and CSS, with no build step, no JavaScript (except the one-line store
 | `support/index.html` | Support, FAQ and credits: https://qalil.app/support/ |
 | `guides/` | Guides (index + one folder per guide): https://qalil.app/guides/ |
 | `get/index.html` | https://qalil.app/get/: redirects to the App Store (Google Play for Android once `PLAY_URL` is set) |
+| `android-version.json` | The newest Qalil version on Google Play, read by the Android app's "Update available" alert. Raise `latest` only once that version is live for everyone on Play (review done, rollout at 100%); see PLAY.md in the app repo |
 | `404.html` | Not found |
 
 - `assets/site.css`: all styles. Colours match the app (dark only).
