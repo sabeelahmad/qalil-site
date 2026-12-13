@@ -35,9 +35,9 @@
 
   <main id="main" class="wrap">
     <h1>Privacy policy</h1>
-    <p class="meta">Effective 23 October 2026 · updated 11 December 2026</p>
+    <p class="meta">Effective 23 October 2026 · updated 13 December 2026</p>
 
-    <p class="lede">Qalil doesn’t collect personal data. There are no accounts, and everything the app stores stays on your phone. The only things Qalil sends are checks for app updates and new versions, requests for the recitation audio if you listen along, downloads of the surahs in the Meaning tab, and anonymous usage counts that you can turn off, all described below. None of them says what you read or which apps you picked.</p>
+    <p class="lede">Qalil doesn’t collect personal data. There are no accounts, and everything the app stores stays on your phone. The only things Qalil sends are checks for app updates and new versions, requests for the recitation audio if you listen along, downloads of the surahs in the Meaning tab, anonymous usage counts that you can turn off, and reports of errors that crash Qalil or break a screen, all described below. None of them says what you read or which apps you picked.</p>
 
     <h2>What Qalil stores on your phone</h2>
     <p>To work, Qalil keeps a small database on your phone. It holds:</p>
@@ -86,12 +86,18 @@
       <li>in the reader: when it opens and what opened it (the home screen, a reminder or Qalil’s pause screen), how far you were into today’s time (in steps of 10%), and when you leave before the day’s time is done, how you left, how many seconds you read and how many pages you turned on that visit, and whether “Still reading?” appeared;</li>
       <li>when you reach the day’s time: your target in minutes, how many reading sessions it took that day, and which day of reading with Qalil it is;</li>
       <li>when you pause Qalil, for how many days;</li>
+      <li>from Qalil 1.0.11, your reading streak: its length in days when it reaches a milestone (such as 7 or 30 days) or comes back after a missed day, when you open the streak screen, and when you turn the streak off or on in Settings;</li>
+      <li>from Qalil 1.0.11, when Qalil asks again about pausing apps after your first and third day: that it asked, on which day, and whether you chose to set it up or not now; on Android, which of the pause’s phone settings you opened and whether it was on when you came back;</li>
       <li>when you turn <strong>Share anonymous usage</strong> off or back on, as described below;</li>
       <li>in the Meaning tab: when it opens, which steps of a surah you reach (such as the story or the questions), when you finish a surah, how many surahs you have finished, how many of its questions you got right, whether its recitation and drawing played, whether a drawing failed to download or play, whether you answered the next day’s question right, and when you open Report an issue. Never which surah;</li>
       <li>with each of these: a random ID made for this install of Qalil, the app’s version, your phone’s model and operating system version, its language and time zone. Like any website you visit, PostHog also sees your IP address and may use it to estimate your country.</li>
     </ul>
     <p>Never sent: your name or anything that identifies you, an advertising identifier, the Quran text, which surah, page or ayah you read, your bookmark, your daily time, or which apps you picked. Qalil never links the random ID to you or to other apps, and the counts aren’t used for advertising or sold. Deleting Qalil deletes the random ID. See <a href="https://posthog.com/privacy">PostHog’s privacy policy</a>.</p>
-    <p>You can turn this off at any time in Qalil’s Settings, under <strong>Share anonymous usage</strong>. When you turn it off, Qalil sends one last count saying only that it was turned off, so its developer knows how many people turn it off; turning it back on is counted the same way. While it’s off, no usage counts are sent. Qalil still loads PostHog’s settings for the app when it opens; that request carries no usage counts.</p>
+    <p>You can turn this off at any time in Qalil’s Settings, under <strong>Share anonymous usage</strong>. When you turn it off, Qalil sends one last count saying only that it was turned off, so its developer knows how many people turn it off; turning it back on is counted the same way. While it’s off, no usage counts are sent; error reports still are (see below). Qalil still loads PostHog’s settings for the app when it opens; that request carries no usage counts.</p>
+
+    <h2>Error reports</h2>
+    <p>From Qalil 1.0.11, when something goes wrong that Qalil doesn’t handle, for example the app crashes or a screen fails to show, it sends an error report to PostHog, stored in the European Union (Frankfurt), so the problem can be found and fixed. A report contains the error message and where in Qalil’s code it happened, with the same random install ID, app version, phone model, operating system version, language and time zone that come with the usage counts. It never contains what you read, your bookmark or the apps you picked.</p>
+    <p>Error reports are sent even when <strong>Share anonymous usage</strong> is off, because they’re what keeps Qalil working; that switch covers the usage counts only. They aren’t used for advertising or sold.</p>
 
     <h2>Meaning</h2>
     <p>From Qalil 1.0.6, the Meaning tab explains one surah a day: what’s happening in it, what each ayah means, a drawing for each ayah, and a few questions. The surahs aren’t bundled in the app, so new ones can arrive without an update. Qalil downloads them from its own file server, media.qalil.app, which Cloudflare runs:</p>
@@ -112,8 +118,8 @@
     <h2>What Qalil doesn’t do</h2>
     <ul>
       <li>No tracking or advertising, and no analytics beyond the anonymous usage counts above, which you can turn off.</li>
-      <li>No crash reporting, apart from the error message when an app update fails to load.</li>
-      <li>No third-party services that receive your personal data. The only outside services are Expo, for app updates, Apple’s App Store, for the new-version check on iPhone, GitHub, which hosts this website and its new-version file for Android, Quranicaudio and Tarteel, for the recitation audio, Cloudflare, which serves the Meaning surahs from media.qalil.app, and PostHog, for the anonymous usage counts, as described above. None of them receives what you read, your bookmark or the apps you picked.</li>
+      <li>No crash reporting beyond the error reports above and the error message when an app update fails to load.</li>
+      <li>No third-party services that receive your personal data. The only outside services are Expo, for app updates, Apple’s App Store, for the new-version check on iPhone, GitHub, which hosts this website and its new-version file for Android, Quranicaudio and Tarteel, for the recitation audio, Cloudflare, which serves the Meaning surahs from media.qalil.app, and PostHog, for the anonymous usage counts and error reports, as described above. None of them receives what you read, your bookmark or the apps you picked.</li>
       <li>No other network requests. The Quran text, fonts, translation and word timings are all bundled in the app, so Qalil works offline; without a connection it simply skips both checks, keeps any usage counts on the phone until it’s online again, and only listening along and a surah you haven’t opened yet in the Meaning tab need one. The Privacy and Contact links in Settings open this website in a browser.</li>
     </ul>
 
@@ -124,7 +130,7 @@
     <p>Qalil isn’t directed at children under 13. It collects no personal data from anyone, children included.</p>
 
     <h2>Changes to this policy</h2>
-    <p>If this ever changes (for example, if crash reporting is added), this page will be updated before that version of the app is released. Each change will be listed below with its date.</p>
+    <p>If this ever changes (for example, if Qalil starts sending something new), this page will be updated before that version of the app is released. Each change will be listed below with its date.</p>
     <ul>
       <li>23 October 2026: first version.</li>
       <li>25 October 2026: said that the Privacy and Contact links in the app open this website.</li>
@@ -138,6 +144,7 @@
       <li>2 December 2026: the setup counts now include how many apps, categories and websites are picked when the app picker opens and closes (still never which ones), and whether saving them worked.</li>
       <li>10 December 2026: added the new-version check on Android (the file it reads from this website, hosted by GitHub, and how often), and said that the rating prompt also appears on Android, through Google Play, and once after the third day of reading.</li>
       <li>11 December 2026: turning <strong>Share anonymous usage</strong> off now sends one last count saying it was turned off, and turning it back on sends one saying so. Nothing is sent while it’s off.</li>
+      <li>13 December 2026: added error reports through PostHog, from Qalil 1.0.11, which are sent even when <strong>Share anonymous usage</strong> is off; and the new usage counts for reading streaks and for the pause question after the first and third day.</li>
     </ul>
 
     <h2>Contact</h2>
