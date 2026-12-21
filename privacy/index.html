@@ -35,7 +35,7 @@
 
   <main id="main" class="wrap">
     <h1>Privacy policy</h1>
-    <p class="meta">Effective 23 October 2026 · updated 13 December 2026</p>
+    <p class="meta">Effective 23 October 2026 · updated 21 December 2026</p>
 
     <p class="lede">Qalil doesn’t collect personal data. There are no accounts, and everything the app stores stays on your phone. The only things Qalil sends are checks for app updates and new versions, requests for the recitation audio if you listen along, downloads of the surahs in the Meaning tab, anonymous usage counts that you can turn off, and reports of errors that crash Qalil or break a screen, all described below. None of them says what you read or which apps you picked.</p>
 
@@ -64,7 +64,7 @@
       <li><strong>Display over other apps</strong>, to show Qalil’s pause screen over an app you picked.</li>
       <li><strong>Alarms &amp; reminders</strong>, to start the pause at your time while Qalil is closed.</li>
     </ul>
-    <p>You pick apps from a list of the apps on your phone. Qalil keeps, on your phone: the apps you picked (their package names, such as com.android.chrome), your daily time, when the pause may next start, and a short log of when the pause started and stopped, without app names. None of it is sent anywhere.</p>
+    <p>You pick apps from a list of the apps on your phone. Qalil keeps, on your phone: the apps you picked (their package names, such as com.android.chrome), your daily time, when the pause may next start, and a short log of when the pause started and stopped, without app names. None of it is sent anywhere, except a few counts Qalil makes from that log to check that the pause works on your phone, described under <a href="#usage-counts">Anonymous usage counts</a>.</p>
     <p>While apps are paused, Android shows a notice from Qalil, as it does for any app working in the background.</p>
 
     <h2>Notifications</h2>
@@ -76,7 +76,7 @@
     <p>On Android, Google Play has no such check, so Qalil reads the newest version from a small file on this website, qalil.app/android-version.json, for the same reason: to tell you once when a new version is on Google Play. The request asks only for that file and carries nothing about you or your phone. It’s made from Qalil’s home screen, at most every six hours. This website is hosted by GitHub, which, like any website, sees your IP address.</p>
     <p>Nothing about your reading, your settings or the apps you picked is sent. The random ID isn’t linked to you and isn’t used for tracking or advertising, and deleting Qalil deletes it.</p>
 
-    <h2>Anonymous usage counts</h2>
+    <h2 id="usage-counts">Anonymous usage counts</h2>
     <p>From Qalil 1.0.5, Qalil sends anonymous counts of how the app is used, so its developer can see whether it helps people read and where it gets in the way: for example, how many people open Qalil each day, and how far into the daily time people get before they leave the reader. They go to PostHog, an analytics service, and are stored on PostHog’s servers in the European Union (Frankfurt).</p>
     <p>What’s sent:</p>
     <ul>
@@ -88,6 +88,7 @@
       <li>when you pause Qalil, for how many days;</li>
       <li>from Qalil 1.0.11, your reading streak: its length in days when it reaches a milestone (such as 7 or 30 days) or comes back after a missed day, when you open the streak screen, and when you turn the streak off or on in Settings;</li>
       <li>from Qalil 1.0.11, when Qalil asks again about pausing apps after your first and third day: that it asked, on which day, and whether you chose to set it up or not now; on Android, which of the pause’s phone settings you opened and whether it was on when you came back;</li>
+      <li>on Android, from Qalil 1.0.12, whether the pause worked: whether it came on, and if so on time, late or not until you opened Qalil; how many times its screen came up; how many times your phone had closed it; and a technical error, if there was one. Never your daily time or which apps were paused;</li>
       <li>when you turn <strong>Share anonymous usage</strong> off or back on, as described below;</li>
       <li>in the Meaning tab: when it opens, which steps of a surah you reach (such as the story or the questions), when you finish a surah, how many surahs you have finished, how many of its questions you got right, whether its recitation and drawing played, whether a drawing failed to download or play, whether you answered the next day’s question right, and when you open Report an issue. Never which surah;</li>
       <li>with each of these: a random ID made for this install of Qalil, the app’s version, your phone’s model and operating system version, its language and time zone. Like any website you visit, PostHog also sees your IP address and may use it to estimate your country.</li>
@@ -145,6 +146,7 @@
       <li>10 December 2026: added the new-version check on Android (the file it reads from this website, hosted by GitHub, and how often), and said that the rating prompt also appears on Android, through Google Play, and once after the third day of reading.</li>
       <li>11 December 2026: turning <strong>Share anonymous usage</strong> off now sends one last count saying it was turned off, and turning it back on sends one saying so. Nothing is sent while it’s off.</li>
       <li>13 December 2026: added error reports through PostHog, from Qalil 1.0.11, which are sent even when <strong>Share anonymous usage</strong> is off; and the new usage counts for reading streaks and for the pause question after the first and third day.</li>
+      <li>21 December 2026: added usage counts on Android that check whether the pause worked: whether it came on, how many times its screen came up, how many times the phone had closed it, and any technical error. Never your daily time or which apps were paused.</li>
     </ul>
 
     <h2>Contact</h2>
