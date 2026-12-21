@@ -37,7 +37,7 @@
     <h1>Privacy policy</h1>
     <p class="meta">Effective 23 October 2026 · updated 21 December 2026</p>
 
-    <p class="lede">Qalil doesn’t collect personal data. There are no accounts, and everything the app stores stays on your phone. The only things Qalil sends are checks for app updates and new versions, requests for the recitation audio if you listen along, downloads of the surahs in the Meaning tab, anonymous usage counts that you can turn off, and reports of errors that crash Qalil or break a screen, all described below. None of them says what you read or which apps you picked.</p>
+    <p class="lede">Qalil doesn’t collect personal data. There are no accounts, and everything the app stores stays on your phone. The only things Qalil sends are checks for app updates and new versions, requests for the recitation audio if you listen along, downloads of the surahs in the Meaning tab, anonymous usage counts that you can turn off, your answers to one short survey if you choose to answer it, and reports of errors that crash Qalil or break a screen, all described below. None of them says what you read or which apps you picked.</p>
 
     <h2>What Qalil stores on your phone</h2>
     <p>To work, Qalil keeps a small database on your phone. It holds:</p>
@@ -47,6 +47,7 @@
       <li>your reading sessions: when each one started and ended, and how many seconds you were actively reading;</li>
       <li>the days you completed, with that day’s target;</li>
       <li>whether Qalil has asked why you chose to read without the pause, so it asks only once;</li>
+      <li>whether Qalil has shown you its survey about Qalil+, so it shows it only once;</li>
       <li>in the Meaning tab: which surahs you have opened and finished, and when, where you are in a surah, and your answers to its questions.</li>
     </ul>
     <p>During setup, from Qalil 1.0.7, Qalil asks roughly how long you’re on your phone each day. Your answer is only used to fill in a line on the next screen. It isn’t saved, and it’s never sent.</p>
@@ -96,9 +97,21 @@
     <p>Never sent: your name or anything that identifies you, an advertising identifier, the Quran text, which surah, page or ayah you read, your bookmark, your daily time, or which apps you picked. Qalil never links the random ID to you or to other apps, and the counts aren’t used for advertising or sold. Deleting Qalil deletes the random ID. See <a href="https://posthog.com/privacy">PostHog’s privacy policy</a>.</p>
     <p>You can turn this off at any time in Qalil’s Settings, under <strong>Share anonymous usage</strong>. When you turn it off, Qalil sends one last count saying only that it was turned off, so its developer knows how many people turn it off; turning it back on is counted the same way. While it’s off, no usage counts are sent; error reports still are (see below). Qalil still loads PostHog’s settings for the app when it opens; that request carries no usage counts.</p>
 
+    <h2 id="survey">Survey about Qalil+</h2>
+    <p>From Qalil 1.0.12, if you have a reading streak of 7 days or more, Qalil may ask you once, after your day’s reading, what you think of Qalil+, a paid version we’re considering. Answering is up to you: you can close it at any point, and nothing is charged.</p>
+    <p>What’s sent to PostHog, stored in the European Union (Frankfurt):</p>
+    <ul>
+      <li>that the survey was shown, and whether you closed it without answering;</li>
+      <li>your answers: whether Qalil+ would be worth its price to you, the most you’d pay for a year, and which part you’d use most. Each answer is sent when you go on to the next question, so the ones you’ve given count even if you stop halfway;</li>
+      <li>anything you write in the optional comment box, exactly as you wrote it. Please don’t include your name or other personal details;</li>
+      <li>with your answers: the price you were shown, the country it’s for (from your phone’s region setting), and the length of your streak in days;</li>
+      <li>the same random install ID, app version, phone model, operating system version, language and time zone that come with the usage counts.</li>
+    </ul>
+    <p>We use the answers to decide what Qalil+ should do and cost. They aren’t linked to you, used for advertising or sold. The survey isn’t shown while <strong>Share anonymous usage</strong> is off.</p>
+
     <h2>Error reports</h2>
     <p>From Qalil 1.0.11, when something goes wrong that Qalil doesn’t handle, for example the app crashes or a screen fails to show, it sends an error report to PostHog, stored in the European Union (Frankfurt), so the problem can be found and fixed. A report contains the error message and where in Qalil’s code it happened, with the same random install ID, app version, phone model, operating system version, language and time zone that come with the usage counts. It never contains what you read, your bookmark or the apps you picked.</p>
-    <p>Error reports are sent even when <strong>Share anonymous usage</strong> is off, because they’re what keeps Qalil working; that switch covers the usage counts only. They aren’t used for advertising or sold.</p>
+    <p>Error reports are sent even when <strong>Share anonymous usage</strong> is off, because they’re what keeps Qalil working; that switch covers the usage counts and the survey only. They aren’t used for advertising or sold.</p>
 
     <h2>Meaning</h2>
     <p>From Qalil 1.0.6, the Meaning tab explains one surah a day: what’s happening in it, what each ayah means, a drawing for each ayah, and a few questions. The surahs aren’t bundled in the app, so new ones can arrive without an update. Qalil downloads them from its own file server, media.qalil.app, which Cloudflare runs:</p>
@@ -118,14 +131,14 @@
 
     <h2>What Qalil doesn’t do</h2>
     <ul>
-      <li>No tracking or advertising, and no analytics beyond the anonymous usage counts above, which you can turn off.</li>
+      <li>No tracking or advertising, and no analytics beyond the anonymous usage counts and the one survey above, which you can turn off.</li>
       <li>No crash reporting beyond the error reports above and the error message when an app update fails to load.</li>
-      <li>No third-party services that receive your personal data. The only outside services are Expo, for app updates, Apple’s App Store, for the new-version check on iPhone, GitHub, which hosts this website and its new-version file for Android, Quranicaudio and Tarteel, for the recitation audio, Cloudflare, which serves the Meaning surahs from media.qalil.app, and PostHog, for the anonymous usage counts and error reports, as described above. None of them receives what you read, your bookmark or the apps you picked.</li>
+      <li>No third-party services that receive your personal data. The only outside services are Expo, for app updates, Apple’s App Store, for the new-version check on iPhone, GitHub, which hosts this website and its new-version file for Android, Quranicaudio and Tarteel, for the recitation audio, Cloudflare, which serves the Meaning surahs from media.qalil.app, and PostHog, for the anonymous usage counts, survey answers and error reports, as described above. None of them receives what you read, your bookmark or the apps you picked.</li>
       <li>No other network requests. The Quran text, fonts, translation and word timings are all bundled in the app, so Qalil works offline; without a connection it simply skips both checks, keeps any usage counts on the phone until it’s online again, and only listening along and a surah you haven’t opened yet in the Meaning tab need one. The Privacy and Contact links in Settings open this website in a browser.</li>
     </ul>
 
     <h2>Deleting your data</h2>
-    <p>Delete Qalil from your phone and all of its data goes with it: your settings, reading history, Meaning progress and downloads, the apps you picked, the schedule and the random ID used for usage counts. Usage counts already sent aren’t linked to you, so they can’t be picked out as yours; once the random ID is gone, nothing new can be linked to them.</p>
+    <p>Delete Qalil from your phone and all of its data goes with it: your settings, reading history, Meaning progress and downloads, the apps you picked, the schedule and the random ID used for usage counts. Usage counts and survey answers already sent aren’t linked to you, so they can’t be picked out as yours; once the random ID is gone, nothing new can be linked to them.</p>
 
     <h2>Children</h2>
     <p>Qalil isn’t directed at children under 13. It collects no personal data from anyone, children included.</p>
@@ -147,6 +160,7 @@
       <li>11 December 2026: turning <strong>Share anonymous usage</strong> off now sends one last count saying it was turned off, and turning it back on sends one saying so. Nothing is sent while it’s off.</li>
       <li>13 December 2026: added error reports through PostHog, from Qalil 1.0.11, which are sent even when <strong>Share anonymous usage</strong> is off; and the new usage counts for reading streaks and for the pause question after the first and third day.</li>
       <li>21 December 2026: added usage counts on Android that check whether the pause worked: whether it came on, how many times its screen came up, how many times the phone had closed it, and any technical error. Never your daily time or which apps were paused.</li>
+      <li>21 December 2026: added the one-time survey about Qalil+, from Qalil 1.0.12: who sees it, what’s sent (your answers, an optional comment, the price shown, its country and your streak length), and that it isn’t shown while <strong>Share anonymous usage</strong> is off.</li>
     </ul>
 
     <h2>Contact</h2>
